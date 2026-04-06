@@ -1,2 +1,6 @@
-# MIT-Project-ePortfolio
-Completed an 80-hour professional program focused on building AI and data science solutions using no-code and low-code approaches. Covered end-to-end workflows including data preprocessing, model building, evaluation, and deployment.
+# 🌐 AI & Data Science E-Portfolio – Meenakshi Yadav
+
+Welcome to my professional e-portfolio showcasing my journey in **Artificial Intelligence, Data Science, and Applied AI Engineering**.
+
+🔗 **View Portfolio:**  
+👉 https://www.mygreatlearning.com/eportfolio/meenakshi-yadav
